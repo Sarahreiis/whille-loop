@@ -1,21 +1,24 @@
-import java.util.Scanner;
+void main() {
+    Scanner sc = new Scanner(System.in);
 
-public class ex03 {
-    static void main() {
-        Scanner sc = new Scanner (System.in);
-        int num =1;
+    IO.println("Digite um número para ver a tabuada");
+    int numero = sc.nextInt();
 
-        while (num >  -1 ) {
-            IO.println(num);
+    int contador = 1;
 
+    IO.println("\n a Tabuada é:");
 
+  while (contador <= 10) {
 
-            num--;
-
+      IO.println( numero + "x" + contador + " = " + (numero * contador));
 
 
-        }
+      contador++;
 
-    }
+  }
+
+    IO.println("A sua tabuada é : "+"\n" + numero + "sua tabuada esta pronta");
+
 
 }
+

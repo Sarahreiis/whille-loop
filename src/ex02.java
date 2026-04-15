@@ -1,22 +1,19 @@
-static void main() {
-
-    IO.println("Digite um numero");
-
+void main() {
     Scanner sc = new Scanner (System.in);
-    int num = sc.nextInt();
 
+    IO.println("Digite o valor desejado");
+    int numerousuario = sc.nextInt();
+    int resultado = 0;
+    int contador = 0;
 
-    while (num != 0){
-if (num % 2 == 1){
-            IO.println("Esse número é impar");
-        }else{
-            IO.println("Este número é par");
+    while (contador <= numerousuario) {
+        resultado = resultado + contador;
+        contador++;
 
-        }
-        IO.println("Digite outro numero");
-num = sc.nextInt();
-
-        }
-
+    }
+    IO.println(resultado);
 
 }
+
+
+

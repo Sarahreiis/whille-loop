@@ -1,16 +1,15 @@
 void main() {
-    Scanner sc = new Scanner (System.in);
 
-    IO.println("Digite o valor desejado");
-    int numerousuario = sc.nextInt();
-    int resultado = 0;
-    int contador = 0;
+    Scanner sc = new Scanner(System.in);
 
-    while (contador <= numerousuario) {
-        resultado = resultado + contador;
-        contador++;
+    int num = 0;
+    int num1 = 7;
 
-    }
-    IO.println(resultado);
+    while (num != num1) {
+        IO.println("Digite um numero");
+        num = sc.nextInt();
 
 }
+
+
+    }
